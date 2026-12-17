@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Chaaru2898
-- 👀 I’m interested in ...data science
+- 👀 I’m interested in ...Software Engineering 
 x- faang 
 - 📫 How to reach me ...chaaruprathikshaa28@gmail.com
 
